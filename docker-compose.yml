@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  web:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      # Set GEMINI_API_KEY in your host environment or in a .env file used by docker-compose
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+    restart: unless-stopped

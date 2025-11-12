@@ -1,0 +1,29 @@
+{
+  "name": "copia-de-padelmania",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "@google/genai": "^1.27.0",
+    "lucide-react": "^0.548.0",
+    "express": "^4.18.2",
+    "helmet": "^7.0.0",
+    "dotenv": "^16.1.4",
+    "cors": "^2.8.5",
+    "mongodb": "^5.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}
